@@ -14,8 +14,6 @@
   </picture>
 </p>
 
-<p align="center">Ben yokken de ışığı açık bırakıyorum.</p>
-
 <p align="center">
   <a href="https://btylmz.com">btylmz.com</a>
 </p>
